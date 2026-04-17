@@ -1,5 +1,8 @@
 # University Management Website (React + Express + SQL Server)
 
+🌐 **Live Demo (Frontend Only):** [https://university-db-lklb.vercel.app/](https://university-db-lklb.vercel.app/)  
+> *Note: The backend runs locally for testing purposes. Please follow the instructions below to run the API locally to connect with the frontend.*
+
 A full-stack University Management system that manages:
 
 - Colleges (with multiple contact numbers)
