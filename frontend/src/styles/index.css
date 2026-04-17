@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: "Sora", sans-serif;
+}
+
+.font-display {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 20% -10%, rgba(126, 200, 255, 0.2), transparent 35%),
+    radial-gradient(circle at 90% 10%, rgba(244, 183, 64, 0.12), transparent 30%),
+    #071825;
+}
+
+* {
+  box-sizing: border-box;
+}
